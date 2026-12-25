@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umer &amp; Sana — Luxury Wedding Invitation | FATUM KREATIVE AIC</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cormorant Garamond, Great Vibes, Inter, and Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        burgundy: {
+                            950: '#24050a',
+                            900: '#3a0811',
+                            800: '#520c18',
+                            700: '#6e1121',
+                            600: '#8a172b',
+                        },
+                        ivory: {
+                            50: '#fdfbf7',
+                            100: '#f8f2e8',
+                            200: '#efe3d0',
+                        },
+                        champagne: {
+                            300: '#e8d2a6',
+                            400: '#d4b47c',
+                            500: '#b89456',
+                            600: '#9a783e',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        script: ['"Great Vibes"', 'cursive'],
+                        sans: ['"Inter"', 'sans-serif'],
+                        urdu: ['"Noto Nastaliq Urdu"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Velvet Burgundy Background Texture */
+        .bg-velvet-burgundy {
+            background-color: #3a0811;
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(138, 23, 43, 0.55) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(110, 17, 33, 0.65) 0%, transparent 55%),
+                radial-gradient(circle at 50% 50%, rgba(36, 5, 10, 0.4) 0%, rgba(36, 5, 10, 0.9) 100%),
+                repeating-linear-gradient(45deg, rgba(255,255,255,0.012) 0px, rgba(255,255,255,0.012) 1px, transparent 1px, transparent 3px);
+        }
+
+        /* Embossed Ivory Paper Texture */
+        .bg-embossed-ivory {
+            background-color: #f8f2e8;
+            background-image: 
+                radial-gradient(rgba(184, 148, 86, 0.09) 1px, transparent 0),
+                radial-gradient(rgba(110, 17, 33, 0.03) 1px, transparent 0);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+
+        /* Subtle Antique Gold Foil Text */
+        .text-gold-foil {
+            background: linear-gradient(135deg, #f3e0b5 0%, #c8a25d 45%, #f0d7a0 75%, #9f7c3c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* 3D Envelope Perspective & Animations */
+        .envelope-scene {
+            perspective: 1400px;
+        }
+
+        .envelope-wrapper {
+            position: relative;
+            width: 340px;
+            height: 240px;
+            transform-style: preserve-3d;
+            transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        @media (min-width: 640px) {
+            .envelope-wrapper {
+                width: 440px;
+                height: 300px;
+            }
+        }
+
+        .envelope-body {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(145deg, #5c0d1b, #36060f);
+            border-radius: 10px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75), inset 0 0 0 2px rgba(212, 180, 124, 0.45);
+            overflow: visible;
+        }
+
+        .envelope-pocket {
+            position: absolute;
+            inset: 0;
+            border-radius: 10px;
+            z-index: 3;
+            pointer-events: none;
+            background: 
+                linear-gradient(33deg, rgba(92,13,27,0.98) 49.5%, transparent 50%),
+                linear-gradient(-33deg, rgba(72,9,20,0.98) 49.5%, transparent 50%),
+                linear-gradient(to top, rgba(64,8,18,1) 0%, rgba(92,13,27,0.95) 55%, transparent 56%);
+            border-bottom: 2px solid rgba(212, 180, 124, 0.4);
+        }
+
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 62%;
+            transform-origin: top center;
+            transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.3s ease 0.5s;
+            z-index: 4;
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+            background: linear-gradient(180deg, #6e1121 0%, #460813 100%);
+            border-top: 2px solid rgba(212, 180, 124, 0.55);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        .envelope-flap-seal {
+            position: absolute;
+            top: 56%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 5;
+            transition: opacity 0.5s ease, transform 0.6s ease;
+        }
+
+        .envelope-card {
+            position: absolute;
+            left: 6%;
+            right: 6%;
+            top: 8%;
+            bottom: 8%;
+            background: #fdfbf7;
+            border-radius: 8px;
+            z-index: 2;
+            padding: 1.25rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+            border: 2px solid #d4b47c;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.55s;
+        }
+
+        /* Opened State */
+        .envelope-wrapper.opened .envelope-flap {
+            transform: rotateX(180deg);
+            z-index: 1;
+        }
+
+        .envelope-wrapper.opened .envelope-flap-seal {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.5);
+            pointer-events: none;
+        }
+
+        .envelope-wrapper.opened .envelope-card {
+            transform: translateY(-65%);
+            z-index: 6;
+        }
+
+        /* Floral Corner Decorative Pulse */
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-6px) rotate(1deg); }
+        }
+
+        .floral-float {
+            animation: gentleFloat 7s ease-in-out infinite;
+        }
+
+        /* Fade-in Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Spinning Vinyl/Music Icon */
+        @keyframes slowSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .spin-slow {
+            animation: slowSpin 6s linear infinite;
+        }
+
+        /* Urdu typography spacing */
+        .urdu-text {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            line-height: 2.3;
+            direction: rtl;
+        }
+
+        /* Stationery Board & Video-Inspired Interactive Tiles */
+        .stationery-board {
+            background-color: #f8f2e8;
+            background-image:
+                radial-gradient(rgba(184, 148, 86, 0.14) 1px, transparent 0),
+                radial-gradient(rgba(110, 17, 33, 0.05) 1px, transparent 0);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+
+        .stationery-card {
+            background: linear-gradient(160deg, #fdfbf7 0%, #f5ece0 100%);
+            border: 1px solid rgba(184, 148, 86, 0.45);
+            box-shadow: 0 16px 36px rgba(36, 5, 10, 0.12), inset 0 0 0 5px rgba(253, 251, 247, 0.85);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+
+        .stationery-card:hover {
+            transform: translateY(-6px) rotate(0deg);
+            box-shadow: 0 24px 48px rgba(58, 8, 17, 0.22), inset 0 0 0 5px rgba(253, 251, 247, 0.95);
+        }
+
+        .ribbon-badge {
+            background: linear-gradient(135deg, #520c18 0%, #3a0811 60%, #6e1121 100%);
+            border: 1px solid rgba(212, 180, 124, 0.7);
+            box-shadow: 0 10px 24px rgba(36, 5, 10, 0.28);
+        }
+
+        .polaroid-tile {
+            background: #fdfbf7;
+            padding: 10px 10px 28px 10px;
+            border: 1px solid rgba(184, 148, 86, 0.4);
+            box-shadow: 0 14px 30px rgba(36, 5, 10, 0.18);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .polaroid-tile:hover {
+            transform: translateY(-6px) rotate(0deg) scale(1.02);
+            box-shadow: 0 22px 42px rgba(36, 5, 10, 0.28);
+        }
+
+        .view-panel {
+            animation: panelFade 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        @keyframes panelFade {
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #24050a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b89456;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-velvet-burgundy text-ivory-50 font-sans antialiased overflow-x-hidden selection:bg-champagne-400 selection:text-burgundy-950">
+
+    <!-- ============================================================
+         TOAST NOTIFICATION (Replaces alert/confirm)
+    ============================================================ -->
+    <div id="toast" class="fixed top-6 left-1/2 -translate-x-1/2 z-[100] hidden items-center gap-3 bg-burgundy-950/95 border border-champagne-400/70 text-ivory-50 px-6 py-3 rounded-full shadow-2xl backdrop-blur-md transition-all duration-300">
+        <i id="toast-icon" class="fa-solid fa-circle-check text-champagne-400"></i>
+        <span id="toast-message" class="text-sm font-medium tracking-wide">Notification</span>
+    </div>
+
+    <!-- ============================================================
+         01 & 03. OPENING SCREEN — 3D FLORAL ENVELOPE
+    ============================================================ -->
+    <div id="opening-overlay" class="fixed inset-0 z-50 bg-velvet-burgundy flex flex-col items-center justify-between py-8 px-4 transition-opacity duration-1000 ease-in-out overflow-y-auto">
+        <!-- Decorative SVG Burgundy Rose Corners -->
+        <svg class="absolute top-0 left-0 w-44 sm:w-64 opacity-45 pointer-events-none floral-float" viewBox="0 0 200 200" fill="none">
+            <path d="M-10 -10 C 40 10, 90 40, 120 120 C 70 100, 20 80, -10 150 Z" fill="#6e1121"/>
+            <circle cx="48" cy="48" r="28" fill="#8a172b"/>
+            <circle cx="48" cy="48" r="18" fill="#520c18"/>
+            <circle cx="48" cy="48" r="9" fill="#d4b47c" opacity="0.55"/>
+            <circle cx="95" cy="30" r="18" fill="#6e1121"/>
+            <circle cx="30" cy="95" r="20" fill="#6e1121"/>
+            <path d="M10 130 Q 60 110 110 60" stroke="#d4b47c" stroke-width="1.2" opacity="0.6"/>
+        </svg>
+        <svg class="absolute bottom-0 right-0 w-44 sm:w-64 opacity-45 pointer-events-none rotate-180 floral-float" viewBox="0 0 200 200" fill="none">
+            <path d="M-10 -10 C 40 10, 90 40, 120 120 C 70 100, 20 80, -10 150 Z" fill="#6e1121"/>
+            <circle cx="48" cy="48" r="28" fill="#8a172b"/>
+            <circle cx="48" cy="48" r="18" fill="#520c18"/>
+            <circle cx="48" cy="48" r="9" fill="#d4b47c" opacity="0.55"/>
+            <circle cx="95" cy="30" r="18" fill="#6e1121"/>
+            <circle cx="30" cy="95" r="20" fill="#6e1121"/>
+            <path d="M10 130 Q 60 110 110 60" stroke="#d4b47c" stroke-width="1.2" opacity="0.6"/>
+        </svg>
+
+        <!-- Original FATUM KREATIVE AIC Logo at Top -->
+        <div class="relative z-10 flex flex-col items-center animate-fade-in">
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full p-1 bg-gradient-to-br from-champagne-300 via-champagne-500 to-champagne-300 shadow-2xl">
+                <img src="GEM_PHOTO_BD80FCBB-C959-410C-BBAE-B88170E55FA7_L0_001_07883432-ED5D-4223-B6C2-31E58FA05CCC_IMG_1090.jpeg"
+                     alt="FATUM KREATIVE AIC Logo"
+                     onerror="this.src='https://placehold.co/200x200/fdfbf7/520c18?text=FATUM+AIC'"
+                     class="w-full h-full object-cover rounded-full bg-ivory-50">
+            </div>
+            <p class="mt-2 text-[10px] sm:text-xs tracking-[0.28em] uppercase text-champagne-300/90 font-medium">Presents a Royal Wedding Invitation</p>
+        </div>
+
+        <!-- 3D Burgundy Floral Envelope -->
+        <div class="relative z-10 flex flex-col items-center my-6">
+            <div class="envelope-scene">
+                <div id="envelope" class="envelope-wrapper">
+                    <div class="envelope-body">
+                        <!-- Embossed Ornamental Inner Border -->
+                        <div class="absolute inset-3 border border-champagne-400/25 rounded-md pointer-events-none z-10"></div>
+
+                        <!-- Sliding Invitation Card -->
+                        <div class="envelope-card">
+                            <p class="text-[10px] tracking-[0.3em] uppercase text-burgundy-700 font-semibold mb-1">The Wedding of</p>
+                            <h2 class="font-script text-4xl sm:text-5xl text-burgundy-800 leading-none">Umer &amp; Sana</h2>
+                            <div class="w-16 h-[1px] bg-champagne-500 my-2"></div>
+                            <p class="font-serif italic text-burgundy-900/80 text-xs sm:text-sm">With the blessings of Allah, we invite you to celebrate our Nikah</p>
+                        </div>
+
+                        <!-- Envelope Front Pocket -->
+                        <div class="envelope-pocket"></div>
+
+                        <!-- Envelope Flap -->
+                        <div class="envelope-flap flex items-start justify-center pt-4">
+                            <div class="w-12 h-12 rounded-full border border-champagne-300/40 opacity-30"></div>
+                        </div>
+
+                        <!-- Wax Seal -->
+                        <div class="envelope-flap-seal">
+                            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-br from-champagne-300 via-champagne-500 to-champagne-600 shadow-2xl flex items-center justify-center border-2 border-champagne-300/80">
+                                <div class="w-12 h-12 sm:w-16 sm:h-16 rounded-full border border-burgundy-900/40 flex flex-col items-center justify-center text-burgundy-950 font-serif font-bold">
+                                    <span class="text-sm sm:text-base tracking-widest">U &amp; S</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Names & Open Invitation Button -->
+            <div class="text-center mt-8">
+                <h1 class="font-script text-5xl sm:text-6xl text-gold-foil drop-shadow-lg">Umer &amp; Sana</h1>
+                <p class="text-xs sm:text-sm tracking-[0.25em] uppercase text-ivory-200/80 mt-2 mb-6">A Celebration of Love, Faith &amp; Eternity</p>
+                <button id="open-invitation-btn" onclick="openInvitation()"
+                        class="group relative inline-flex items-center gap-3 px-8 py-3.5 rounded-full bg-gradient-to-r from-champagne-500 via-champagne-300 to-champagne-500 text-burgundy-950 font-semibold text-xs sm:text-sm tracking-[0.22em] uppercase shadow-[0_10px_35px_rgba(212,180,124,0.35)] hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer">
+                    <i class="fa-solid fa-envelope-open-text text-sm"></i>
+                    <span>Open Invitation</span>
+                </button>
+            </div>
+        </div>
+
+        <p class="relative z-10 text-[11px] tracking-[0.2em] text-ivory-200/50 uppercase">Designed &amp; Crafted by FATUM KREATIVE AIC</p>
+    </div>
+
+    <!-- ============================================================
+         MAIN WEBSITE CONTENT (Visible after envelope opens)
+    ============================================================ -->
+    <main id="main-content" class="hidden">
+
+        <!-- Sticky Top Navigation Bar -->
+        <header class="fixed top-0 left-0 right-0 z-40 bg-burgundy-950/80 backdrop-blur-md border-b border-champagne-400/20">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+                <a href="#hero" class="font-script text-2xl sm:text-3xl text-gold-foil">Umer &amp; Sana</a>
+
+                <nav class="hidden md:flex items-center gap-7 text-xs tracking-[0.2em] uppercase text-ivory-100/90">
+                    <a href="#hero" class="hover:text-champagne-300 transition">Home</a>
+                    <a href="#story" class="hover:text-champagne-300 transition">Our Story</a>
+                    <a href="#gallery" class="hover:text-champagne-300 transition">Gallery</a>
+                    <a href="#details" class="hover:text-champagne-300 transition">Details</a>
+                    <a href="#rsvp" class="hover:text-champagne-300 transition">RSVP</a>
+                    <a href="#wishes" class="hover:text-champagne-300 transition">Wishes</a>
+                </nav>
+
+                <!-- Owner Management Gear Icon (Subtle) -->
+                <div class="flex items-center gap-2">
+                    <button onclick="switchStationeryView('board')" class="px-3 py-1.5 rounded-full border border-champagne-400/40 text-[10px] uppercase tracking-[0.18em] text-champagne-300 hover:bg-champagne-400 hover:text-burgundy-950 transition">
+                        Board
+                    </button>
+                    <button onclick="reopenEnvelope()" title="Back to Envelope"
+                            class="px-3 py-1.5 rounded-full border border-champagne-400/40 text-[10px] uppercase tracking-[0.18em] text-ivory-100 hover:bg-champagne-400 hover:text-burgundy-950 transition">
+                        Envelope
+                    </button>
+                    <button onclick="openOwnerModal()" title="Owner Settings"
+                            class="w-9 h-9 rounded-full border border-champagne-400/40 text-champagne-300 hover:bg-champagne-400 hover:text-burgundy-950 transition flex items-center justify-center">
+                        <i class="fa-solid fa-sliders text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============================================================
+             VIDEO-INSPIRED INTERACTIVE STATIONERY BOARD (Invitation Page)
+        ============================================================ -->
+        <section id="stationery-board-view" class="view-panel pt-24 pb-16 px-4 stationery-board text-burgundy-950 border-b border-champagne-400/30">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-8">
+                    <p class="text-[11px] tracking-[0.32em] uppercase text-burgundy-700 font-semibold">Interactive Invitation Suite</p>
+                    <h2 class="font-script text-5xl sm:text-6xl text-burgundy-800">Umer &amp; Sana</h2>
+                    <p class="font-serif italic text-burgundy-900/75 text-base sm:text-lg">Tap any stationery card, ring tile, or polaroid to explore</p>
+                </div>
+
+                <!-- Collage Grid inspired by the Canva Wedding Video -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <!-- Left: Main Invitation Card + Polaroid -->
+                    <div class="md:col-span-5 space-y-5">
+                        <div onclick="switchStationeryView('details')" class="stationery-card rounded-2xl p-7 text-center cursor-pointer -rotate-1">
+                            <p class="text-[10px] tracking-[0.28em] uppercase text-burgundy-700 mb-1">The Nikah of</p>
+                            <h3 class="font-script text-5xl text-burgundy-800 leading-none mb-2">Umer &amp; Sana</h3>
+                            <div class="w-14 h-[1px] bg-champagne-500 mx-auto my-3"></div>
+                            <p class="font-serif text-lg text-burgundy-950 font-semibold">May 9 &amp; 10, 2027</p>
+                            <p class="text-xs uppercase tracking-[0.2em] text-burgundy-700 mt-1">Belagavi, India</p>
+                        </div>
+
+                        <div onclick="openLightbox(0)" class="polaroid-tile rounded-xl cursor-pointer rotate-1 max-w-xs mx-auto">
+                            <div class="aspect-[4/3] overflow-hidden rounded-md bg-burgundy-900">
+                                <img src="GEM_PHOTO_0B3F2D3F-2E7E-47BB-88C7-6106158E3363_L0_001_72532F28-160B-44F8-9DC8-F310206B9ABC_c7e62e74-175c-4596-bf1c-2f5045286724.jpeg"
+                                     alt="Umer & Sana Main Couple Portrait"
+                                     onerror="this.src='https://placehold.co/500x375/3a0811/d4b47c?text=Umer+%26+Sana'"
+                                     class="w-full h-full object-cover object-top">
+                            </div>
+                            <p class="text-center font-serif italic text-xs text-burgundy-900 mt-2">Click to See • Nikah Portrait</p>
+                        </div>
+                    </div>
+
+                    <!-- Center: Ring Tile + RSVP Ribbon + Swans -->
+                    <div class="md:col-span-3 flex flex-col items-center gap-5">
+                        <button onclick="switchStationeryView('gift')" class="stationery-card w-44 h-40 rounded-2xl flex flex-col items-center justify-center p-4 cursor-pointer rotate-2">
+                            <i class="fa-solid fa-ring text-3xl text-burgundy-800 mb-2"></i>
+                            <span class="text-[10px] uppercase tracking-[0.22em] text-burgundy-700 font-semibold">Gift Registry</span>
+                            <span class="font-serif italic text-xs text-burgundy-900/75 mt-1">Tap for Details</span>
+                        </button>
+
+                        <button onclick="switchStationeryView('rsvp')" class="ribbon-badge w-48 py-3.5 px-5 rounded-xl text-ivory-50 text-center cursor-pointer -rotate-2 hover:scale-105 transition">
+                            <span class="block font-serif italic text-xl tracking-wide text-champagne-300">RSVP</span>
+                            <span class="block text-[10px] uppercase tracking-[0.24em] text-ivory-200/80">Here</span>
+                        </button>
+
+                        <div onclick="switchStationeryView('story')" class="text-center cursor-pointer group">
+                            <div class="inline-flex items-center justify-center gap-2 text-burgundy-800 text-2xl mb-1">
+                                <i class="fa-solid fa-dove -scale-x-100 text-champagne-600"></i>
+                                <i class="fa-solid fa-dove text-champagne-600"></i>
+                            </div>
+                            <p class="font-serif italic text-xs text-burgundy-900/80 group-hover:text-burgundy-700">With Love • Our Story</p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Date Card + Click Here for Details Crest + Polaroid -->
+                    <div class="md:col-span-4 space-y-5">
+                        <div onclick="switchStationeryView('details')" class="ribbon-badge rounded-2xl p-6 text-center text-ivory-50 cursor-pointer rotate-1">
+                            <p class="font-serif text-3xl text-champagne-300">9th &amp; 10th May</p>
+                            <p class="font-serif text-2xl text-ivory-50">2027</p>
+                            <p class="text-[11px] tracking-[0.2em] uppercase text-ivory-200/80 mt-2">10:00 AM • 07:00 PM</p>
+                            <p class="text-xs text-champagne-300/90 mt-1">Belagavi, India</p>
+                        </div>
+
+                        <button onclick="switchStationeryView('details')" class="w-full stationery-card rounded-full py-5 px-6 text-center cursor-pointer hover:scale-[1.02] transition">
+                            <span class="block font-serif italic text-xs text-burgundy-700">Click Here For</span>
+                            <span class="block font-script text-4xl text-burgundy-800 leading-tight">Details</span>
+                        </button>
+
+                        <div onclick="openLightbox(1)" class="polaroid-tile rounded-xl cursor-pointer -rotate-2 max-w-xs mx-auto">
+                            <div class="aspect-[4/3] overflow-hidden rounded-md bg-burgundy-900">
+                                <img src="GEM_PHOTO_E84A491F-91A7-4E0C-B8C8-938370B63418_L0_001_011FA66A-FDF9-4218-B64F-E0770CC2DC83_f914e2a4-7786-426b-9f7d-e1e79f490b61.jpeg"
+                                     alt="Together in Faith & Love"
+                                     onerror="this.src='https://placehold.co/500x375/3a0811/d4b47c?text=Umer+%26+Sana'"
+                                     class="w-full h-full object-cover object-top">
+                            </div>
+                            <p class="text-center font-serif italic text-xs text-burgundy-900 mt-2">Our Love Story • Tap to Zoom</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Filter Tabs for Focused Video-Style Page Switching -->
+                <div class="mt-10 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+                    <button data-view-btn="all" onclick="switchStationeryView('all')" class="view-tab px-4 py-2 rounded-full text-xs uppercase tracking-[0.18em] bg-burgundy-800 text-ivory-50 font-semibold">Full Invitation</button>
+                    <button data-view-btn="details" onclick="switchStationeryView('details')" class="view-tab px-4 py-2 rounded-full text-xs uppercase tracking-[0.18em] border border-burgundy-800/30 text-burgundy-900 hover:bg-burgundy-800 hover:text-ivory-50 transition">Details &amp; Day</button>
+                    <button data-view-btn="story" onclick="switchStationeryView('story')" class="view-tab px-4 py-2 rounded-full text-xs uppercase tracking-[0.18em] border border-burgundy-800/30 text-burgundy-900 hover:bg-burgundy-800 hover:text-ivory-50 transition">Our Story</button>
+                    <button data-view-btn="gift" onclick="switchStationeryView('gift')" class="view-tab px-4 py-2 rounded-full text-xs uppercase tracking-[0.18em] border border-burgundy-800/30 text-burgundy-900 hover:bg-burgundy-800 hover:text-ivory-50 transition">Gift Registry</button>
+                    <button data-view-btn="rsvp" onclick="switchStationeryView('rsvp')" class="view-tab px-4 py-2 rounded-full text-xs uppercase tracking-[0.18em] border border-burgundy-800/30 text-burgundy-900 hover:bg-burgundy-800 hover:text-ivory-50 transition">RSVP</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             04. HERO SECTION — UMER & SANA
+        ============================================================ -->
+        <section id="hero" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-4 bg-velvet-burgundy overflow-hidden">
+            <!-- Soft Radial Glow -->
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,180,124,0.12)_0%,transparent_65%)] pointer-events-none"></div>
+
+            <div class="relative z-10 max-w-5xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Editorial Copy -->
+                <div class="lg:col-span-6 text-center lg:text-left order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-champagne-400/40 bg-burgundy-900/60 text-champagne-300 text-[11px] tracking-[0.25em] uppercase mb-5">
+                        <i class="fa-solid fa-sparkles text-[10px]"></i>
+                        <span>Bismillah-ir-Rahman-ir-Rahim</span>
+                    </div>
+
+                    <p class="text-xs sm:text-sm tracking-[0.35em] uppercase text-ivory-200/80 mb-2">The Wedding Celebration Of</p>
+                    <h1 class="font-script text-6xl sm:text-7xl xl:text-8xl text-gold-foil leading-tight mb-4">Umer &amp; Sana</h1>
+
+                    <div class="flex items-center justify-center lg:justify-start gap-4 my-5">
+                        <span class="h-[1px] w-12 bg-champagne-400/60"></span>
+                        <span id="hero-date-display" class="font-serif italic text-lg sm:text-xl text-champagne-300">May 9 &amp; 10, 2027 • Belagavi, India</span>
+                        <span class="h-[1px] w-12 bg-champagne-400/60"></span>
+                    </div>
+
+                    <p class="font-serif text-lg sm:text-xl text-ivory-100/85 max-w-lg mx-auto lg:mx-0 leading-relaxed mb-8">
+                        Together with our beloved families, we joyfully invite you to witness and bless the sacred union of our hearts in the noble bond of Nikah.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4">
+                        <a href="#rsvp" class="px-7 py-3 rounded-full bg-gradient-to-r from-champagne-500 via-champagne-300 to-champagne-500 text-burgundy-950 text-xs font-semibold tracking-[0.2em] uppercase shadow-lg hover:scale-105 transition">
+                            Confirm Attendance
+                        </a>
+                        <a href="#story" class="px-7 py-3 rounded-full border border-champagne-400/60 text-champagne-300 text-xs font-semibold tracking-[0.2em] uppercase hover:bg-champagne-400/10 transition">
+                            Read Our Story
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Main Couple Photograph (Preserved Original) -->
+                <div class="lg:col-span-6 order-1 lg:order-2 flex justify-center">
+                    <div class="relative max-w-sm sm:max-w-md w-full">
+                        <!-- Gold Decorative Frame Behind Photo -->
+                        <div class="absolute -inset-3 border border-champagne-400/50 rounded-t-full rounded-b-3xl pointer-events-none"></div>
+                        <div class="absolute -inset-5 border border-champagne-400/20 rounded-t-full rounded-b-3xl pointer-events-none"></div>
+
+                        <div class="relative rounded-t-full rounded-b-3xl overflow-hidden shadow-[0_25px_70px_rgba(0,0,0,0.75)] border-4 border-ivory-100/90 aspect-[4/5] bg-burgundy-900">
+                            <img src="GEM_PHOTO_0B3F2D3F-2E7E-47BB-88C7-6106158E3363_L0_001_72532F28-160B-44F8-9DC8-F310206B9ABC_c7e62e74-175c-4596-bf1c-2f5045286724.jpeg"
+                                 alt="Umer & Sana Main Couple Portrait"
+                                 onerror="this.src='https://placehold.co/600x750/3a0811/d4b47c?text=Umer+%26+Sana'"
+                                 class="w-full h-full object-cover object-top">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             05. OUR STORY — URDU WITH ENGLISH TRANSLATION
+        ============================================================ -->
+        <section id="story" class="relative py-24 px-4 bg-embossed-ivory text-burgundy-950 overflow-hidden">
+            <div class="max-w-4xl mx-auto text-center reveal">
+                <p class="text-xs tracking-[0.3em] uppercase text-burgundy-700 font-semibold mb-3">Our Story</p>
+
+                <!-- Exact Urdu Main Heading -->
+                <h2 class="urdu-text text-4xl sm:text-5xl md:text-6xl font-bold text-burgundy-800 mb-2">
+                    ایک نئی شروعات
+                </h2>
+                <p class="font-serif italic text-xl sm:text-2xl text-champagne-600 mb-10">A New Beginning.</p>
+
+                <!-- Ornamental Divider -->
+                <div class="flex items-center justify-center gap-4 mb-12">
+                    <span class="h-[1px] w-20 bg-burgundy-800/30"></span>
+                    <i class="fa-solid fa-heart text-burgundy-700 text-sm"></i>
+                    <span class="h-[1px] w-20 bg-burgundy-800/30"></span>
+                </div>
+
+                <!-- Story Card -->
+                <div class="bg-ivory-50/90 border border-champagne-400/50 rounded-3xl p-8 sm:p-12 shadow-[0_20px_50px_rgba(58,8,17,0.08)] space-y-10">
+                    <!-- Paragraph 1 -->
+                    <div class="space-y-4">
+                        <p class="urdu-text text-2xl sm:text-3xl text-burgundy-900 font-medium leading-[2.4]">
+                            یہ محبت کی کہانی اب شروع ہوگی، جب دو دل نکاح کے مقدس رشتے میں بندھ جائیں گے۔
+                        </p>
+                        <p class="font-serif italic text-lg sm:text-xl text-burgundy-900/80 max-w-2xl mx-auto">
+                            This love story will truly begin when two hearts are united in the sacred bond of marriage.
+                        </p>
+                    </div>
+
+                    <div class="w-16 h-[1px] bg-champagne-400/70 mx-auto"></div>
+
+                    <!-- Paragraph 2 -->
+                    <div class="space-y-4">
+                        <p class="urdu-text text-2xl sm:text-3xl text-burgundy-900 font-medium leading-[2.4]">
+                            جب دو روحیں ایک دوسرے کا ساتھ چنیں گی، تو زندگی کا ہر آنے والا لمحہ محبت، وفا اور رحمت سے روشن ہوگا۔
+                        </p>
+                        <p class="font-serif italic text-lg sm:text-xl text-burgundy-900/80 max-w-2xl mx-auto">
+                            As two souls choose to walk through life together, every moment ahead will be illuminated by love, faithfulness, and the mercy of Allah.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             08. WEDDING COUNTDOWN
+        ============================================================ -->
+        <section id="countdown" class="py-20 px-4 bg-velvet-burgundy border-y border-champagne-400/20">
+            <div class="max-w-4xl mx-auto text-center reveal">
+                <p class="text-xs tracking-[0.3em] uppercase text-champagne-300 mb-2">Counting Down The Moments</p>
+                <h2 class="font-script text-5xl sm:text-6xl text-gold-foil mb-10">Until Our Forever</h2>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
+                    <div class="bg-burgundy-950/70 border border-champagne-400/40 rounded-2xl p-6 shadow-xl">
+                        <span id="cd-days" class="block font-serif text-4xl sm:text-5xl text-champagne-300 font-bold">00</span>
+                        <span class="text-[11px] tracking-[0.25em] uppercase text-ivory-200/70 mt-1 block">Days</span>
+                    </div>
+                    <div class="bg-burgundy-950/70 border border-champagne-400/40 rounded-2xl p-6 shadow-xl">
+                        <span id="cd-hours" class="block font-serif text-4xl sm:text-5xl text-champagne-300 font-bold">00</span>
+                        <span class="text-[11px] tracking-[0.25em] uppercase text-ivory-200/70 mt-1 block">Hours</span>
+                    </div>
+                    <div class="bg-burgundy-950/70 border border-champagne-400/40 rounded-2xl p-6 shadow-xl">
+                        <span id="cd-minutes" class="block font-serif text-4xl sm:text-5xl text-champagne-300 font-bold">00</span>
+                        <span class="text-[11px] tracking-[0.25em] uppercase text-ivory-200/70 mt-1 block">Minutes</span>
+                    </div>
+                    <div class="bg-burgundy-950/70 border border-champagne-400/40 rounded-2xl p-6 shadow-xl">
+                        <span id="cd-seconds" class="block font-serif text-4xl sm:text-5xl text-champagne-300 font-bold">00</span>
+                        <span class="text-[11px] tracking-[0.25em] uppercase text-ivory-200/70 mt-1 block">Seconds</span>
+                    </div>
+                </div>
+                <p id="countdown-note" class="mt-6 text-xs text-ivory-200/60 italic">
+                    Counting down to the Nikah Ceremony • May 9, 2027 at 10:00 AM • Belagavi, India
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             06. COUPLE PHOTO GALLERY
+        ============================================================ -->
+        <section id="gallery" class="py-24 px-4 bg-embossed-ivory text-burgundy-950">
+            <div class="max-w-6xl mx-auto reveal">
+                <div class="text-center mb-14">
+                    <p class="text-xs tracking-[0.3em] uppercase text-burgundy-700 font-semibold mb-2">Captured Moments</p>
+                    <h2 class="font-script text-5xl sm:text-6xl text-burgundy-800">Our Photo Gallery</h2>
+                    <p class="font-serif italic text-lg text-burgundy-900/70 mt-2">Click any photograph to view in full screen</p>
+                </div>
+
+                <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                    <!-- Rendered dynamically via JavaScript using original uploaded photos -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             09. WEDDING DETAILS
+        ============================================================ -->
+        <section id="details" class="py-24 px-4 bg-velvet-burgundy">
+            <div class="max-w-5xl mx-auto reveal">
+                <div class="text-center mb-14">
+                    <p class="text-xs tracking-[0.3em] uppercase text-champagne-300 mb-2">When &amp; Where</p>
+                    <h2 class="font-script text-5xl sm:text-6xl text-gold-foil">Wedding Details</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Couple Card -->
+                    <div class="bg-burgundy-950/70 border border-champagne-400/40 rounded-3xl p-8 sm:p-10 text-center shadow-2xl">
+                        <div class="w-14 h-14 mx-auto rounded-full bg-champagne-400/15 border border-champagne-400/50 flex items-center justify-center text-champagne-300 mb-5">
+                            <i class="fa-solid fa-ring text-xl"></i>
+                        </div>
+                        <h3 class="font-serif text-3xl text-champagne-300 mb-3">The Bride &amp; Groom</h3>
+                        <p class="text-ivory-100 font-serif text-2xl mb-1">Umer</p>
+                        <p class="text-xs uppercase tracking-[0.2em] text-champagne-300/70 mb-4">Groom</p>
+                        <span class="font-script text-3xl text-champagne-400">&amp;</span>
+                        <p class="text-ivory-100 font-serif text-2xl mt-2 mb-1">Sana</p>
+                        <p class="text-xs uppercase tracking-[0.2em] text-champagne-300/70">Bride</p>
+                    </div>
+
+                    <!-- Event Schedule & Venue Card -->
+                    <div class="bg-burgundy-950/70 border border-champagne-400/40 rounded-3xl p-8 sm:p-10 text-center shadow-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 mx-auto rounded-full bg-champagne-400/15 border border-champagne-400/50 flex items-center justify-center text-champagne-300 mb-5">
+                                <i class="fa-solid fa-mosque text-xl"></i>
+                            </div>
+                            <h3 class="font-serif text-3xl text-champagne-300 mb-4">Nikah Ceremony</h3>
+                            <p id="detail-date" class="font-serif text-xl text-ivory-100 mb-1">May 9, 2027</p>
+                            <p id="detail-time" class="text-sm text-champagne-300/90 mb-4">10:00 AM</p>
+                            <p id="detail-venue" class="font-semibold text-ivory-50 text-lg">Belagavi, India</p>
+                            <p id="detail-address" class="text-sm text-ivory-200/75 mt-1 mb-6">Belagavi, Karnataka, India</p>
+
+                            <div class="w-16 h-[1px] bg-champagne-400/40 mx-auto my-6"></div>
+
+                    <h3 class="font-serif text-3xl text-champagne-300 mb-3">Wedding Reception</h3>
+                    <p class="font-serif text-xl text-ivory-100 mb-1">May 10, 2027</p>
+                    <p class="text-sm text-champagne-300/90 mb-2">07:00 PM</p>
+                    <p class="text-sm text-ivory-200/75 mb-6">Belagavi, India</p>
+                </div>
+                <a id="detail-maps-link" href="https://maps.google.com/?q=Belagavi,+India" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-champagne-400 text-champagne-300 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-champagne-400 hover:text-burgundy-950 transition">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Open Google Maps</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Our Day at a Glance Timeline & Where to Stay (from Video Reference) -->
+        <div class="max-w-5xl mx-auto mt-10 grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
+            <div class="bg-burgundy-950/75 border border-champagne-400/40 rounded-3xl p-8 shadow-2xl">
+                <p class="text-[11px] tracking-[0.28em] uppercase text-champagne-300 text-center mb-1">Schedule</p>
+                <h3 class="font-script text-4xl sm:text-5xl text-gold-foil text-center mb-6">Our Day at a Glance</h3>
+                <div class="space-y-4 border-l-2 border-champagne-400/50 ml-3 pl-6 text-left">
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-champagne-300 font-semibold">10:00 AM • May 9</span>
+                        <p class="font-serif text-xl text-ivory-50">Nikah Ceremony</p>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-champagne-300 font-semibold">01:30 PM • May 9</span>
+                        <p class="font-serif text-xl text-ivory-50">Royal Walima / Feast</p>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-champagne-300 font-semibold">07:00 PM • May 10</span>
+                        <p class="font-serif text-xl text-ivory-50">Wedding Reception</p>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-champagne-300 font-semibold">09:30 PM • May 10</span>
+                        <p class="font-serif text-xl text-ivory-50">Celebration &amp; Blessings</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-burgundy-950/75 border border-champagne-400/40 rounded-3xl p-8 shadow-2xl flex flex-col justify-between">
+                <div>
+                    <p class="text-[11px] tracking-[0.28em] uppercase text-champagne-300 text-center mb-1">Guest Hospitality</p>
+                    <h3 class="font-script text-4xl sm:text-5xl text-gold-foil text-center mb-4">Where to Stay</h3>
+                    <p class="font-serif italic text-ivory-200/80 text-center mb-6">
+                        For guests traveling to Belagavi, India, we recommend arranging accommodations near the venue in advance.
+                    </p>
+                    <div class="space-y-3 text-center">
+                        <div class="p-4 rounded-2xl bg-burgundy-900/60 border border-champagne-400/30">
+                            <p class="font-serif text-lg text-champagne-300">Belagavi City Center Hotels</p>
+                            <p class="text-xs text-ivory-200/70">Convenient access to Nikah &amp; Reception venues</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-burgundy-900/60 border border-champagne-400/30">
+                            <p class="font-serif text-lg text-champagne-300">Family Hospitality Desk</p>
+                            <p class="text-xs text-ivory-200/70">Contact via WhatsApp for assistance</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-6">
+                    <button onclick="switchStationeryView('all')" class="px-6 py-2.5 rounded-full border border-champagne-400/60 text-champagne-300 text-xs uppercase tracking-[0.2em] hover:bg-champagne-400 hover:text-burgundy-950 transition">
+                        ← Back to Full Invitation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     10. DIGITAL GIFT
+        ============================================================ -->
+        <section id="gift" class="py-20 px-4 bg-embossed-ivory text-burgundy-950">
+            <div class="max-w-3xl mx-auto text-center reveal">
+                <p class="text-xs tracking-[0.3em] uppercase text-burgundy-700 font-semibold mb-2">Blessings &amp; Gifts</p>
+                <h2 class="font-script text-5xl sm:text-6xl text-burgundy-800 mb-4">Digital Gift</h2>
+                <p class="font-serif italic text-lg text-burgundy-900/80 mb-8 max-w-xl mx-auto">
+                    Your prayers and presence are the greatest gifts we could ask for. Should you wish to honor us with a token of love, details are available below.
+                </p>
+
+                <div class="bg-ivory-50 border border-champagne-400/60 rounded-3xl p-8 shadow-xl">
+                    <p id="gift-bank-name" class="text-xs tracking-[0.25em] uppercase text-burgundy-700 font-semibold mb-1">Bank / UPI Name</p>
+                    <p id="gift-account-holder" class="font-serif text-2xl text-burgundy-950 mb-3">Umer &amp; Sana (Update in Owner Settings)</p>
+                    <div class="inline-flex items-center gap-3 bg-burgundy-900/5 border border-burgundy-800/20 rounded-xl px-5 py-3 mb-5">
+                        <span id="gift-account-number" class="font-mono text-base sm:text-lg text-burgundy-900 font-semibold tracking-wider">Details Not Yet Added</span>
+                    </div>
+                    <div>
+                        <button onclick="copyGiftDetails()"
+                                class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-burgundy-800 text-ivory-50 text-xs uppercase tracking-[0.2em] font-semibold hover:bg-burgundy-700 transition">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>Copy Details</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             11. RSVP — CONFIRM ATTENDANCE
+        ============================================================ -->
+        <section id="rsvp" class="py-24 px-4 bg-velvet-burgundy">
+            <div class="max-w-2xl mx-auto reveal">
+                <div class="text-center mb-10">
+                    <p class="text-xs tracking-[0.3em] uppercase text-champagne-300 mb-2">Kindly Respond</p>
+                    <h2 class="font-script text-5xl sm:text-6xl text-gold-foil">RSVP</h2>
+                    <p class="font-serif italic text-lg text-ivory-200/80 mt-2">Your presence would make our celebration even more special.</p>
+                </div>
+
+                <form id="rsvp-form" class="bg-ivory-50 text-burgundy-950 rounded-3xl p-8 sm:p-10 shadow-2xl border-2 border-champagne-400/70 space-y-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] font-semibold text-burgundy-800 mb-2">Guest Name *</label>
+                        <input type="text" id="rsvp-name" required placeholder="Enter your full name"
+                               class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-burgundy-800/25 focus:border-burgundy-700 focus:outline-none text-burgundy-950">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] font-semibold text-burgundy-800 mb-2">Will You Attend? *</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="attendance" value="Joyfully Accepts" checked class="peer sr-only">
+                                <div class="text-center py-3 px-4 rounded-xl border border-burgundy-800/25 peer-checked:bg-burgundy-800 peer-checked:text-ivory-50 peer-checked:border-burgundy-800 transition font-medium text-sm">
+                                    <i class="fa-solid fa-check mr-2"></i>Joyfully Accepts
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="attendance" value="Regretfully Declines" class="peer sr-only">
+                                <div class="text-center py-3 px-4 rounded-xl border border-burgundy-800/25 peer-checked:bg-burgundy-800 peer-checked:text-ivory-50 peer-checked:border-burgundy-800 transition font-medium text-sm">
+                                    <i class="fa-solid fa-xmark mr-2"></i>Regretfully Declines
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] font-semibold text-burgundy-800 mb-2">Number of Guests</label>
+                        <select id="rsvp-guests" class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-burgundy-800/25 focus:border-burgundy-700 focus:outline-none text-burgundy-950">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5+">5 or more Guests</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] font-semibold text-burgundy-800 mb-2">Message (Optional)</label>
+                        <textarea id="rsvp-message" rows="3" placeholder="Leave a note for the couple..."
+                                  class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-burgundy-800/25 focus:border-burgundy-700 focus:outline-none text-burgundy-950"></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="w-full py-3.5 rounded-full bg-burgundy-800 hover:bg-burgundy-700 text-ivory-50 text-xs uppercase tracking-[0.25em] font-semibold shadow-lg transition">
+                        Submit RSVP
+                    </button>
+                </form>
+                <p class="text-center text-[11px] text-ivory-200/50 mt-4">
+                    Responses are saved locally in this browser. Connect a backend (e.g., Formspree, Google Sheets, or Firebase) for multi-device collection.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             12. GUEST WISHES
+        ============================================================ -->
+        <section id="wishes" class="py-24 px-4 bg-embossed-ivory text-burgundy-950">
+            <div class="max-w-4xl mx-auto reveal">
+                <div class="text-center mb-12">
+                    <p class="text-xs tracking-[0.3em] uppercase text-burgundy-700 font-semibold mb-2">Prayers &amp; Congratulations</p>
+                    <h2 class="font-script text-5xl sm:text-6xl text-burgundy-800">Guest Wishes</h2>
+                </div>
+
+                <!-- Wish Form -->
+                <form id="wish-form" class="bg-ivory-50 border border-champagne-400/60 rounded-3xl p-6 sm:p-8 shadow-lg mb-10 space-y-4">
+                    <input type="text" id="wish-name" required placeholder="Your Name"
+                           class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-burgundy-800/20 focus:border-burgundy-700 focus:outline-none">
+                    <textarea id="wish-text" required rows="3" placeholder="Write your prayers & wedding wishes for Umer & Sana..."
+                              class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-burgundy-800/20 focus:border-burgundy-700 focus:outline-none"></textarea>
+                    <button type="submit"
+                            class="px-7 py-3 rounded-full bg-burgundy-800 hover:bg-burgundy-700 text-ivory-50 text-xs uppercase tracking-[0.2em] font-semibold transition">
+                        Send Wish
+                    </button>
+                </form>
+
+                <!-- Wishes List -->
+                <div id="wishes-list" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             13. CLOSING SECTION
+        ============================================================ -->
+        <section class="relative py-24 px-4 bg-velvet-burgundy text-center overflow-hidden border-t border-champagne-400/20">
+            <div class="max-w-3xl mx-auto reveal">
+                <i class="fa-solid fa-heart text-champagne-400 text-2xl mb-6"></i>
+                <p class="font-serif italic text-xl sm:text-2xl text-ivory-100/90 leading-relaxed mb-6">
+                    “May Allah bless this union, surround us with love and mercy, and grant us a lifetime of peace, faith, and happiness together. Thank you for being a cherished part of our journey.”
+                </p>
+                <p class="text-xs tracking-[0.3em] uppercase text-champagne-300 mb-3">With Love,</p>
+                <h2 class="font-script text-6xl sm:text-7xl text-gold-foil">Umer &amp; Sana</h2>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             14. FATUM KREATIVE AIC — FINAL BRAND FOOTER
+        ============================================================ -->
+        <footer class="bg-burgundy-950 text-ivory-100 border-t border-champagne-400/30 py-14 px-4">
+            <div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+                <div class="w-16 h-16 rounded-full p-0.5 bg-gradient-to-br from-champagne-300 to-champagne-600 shadow-xl mb-4">
+                    <img src="GEM_PHOTO_BD80FCBB-C959-410C-BBAE-B88170E55FA7_L0_001_07883432-ED5D-4223-B6C2-31E58FA05CCC_IMG_1090.jpeg"
+                         alt="FATUM KREATIVE AIC"
+                         onerror="this.src='https://placehold.co/150x150/fdfbf7/520c18?text=FATUM+AIC'"
+                         class="w-full h-full object-cover rounded-full bg-ivory-50">
+                </div>
+
+                <h3 class="font-serif text-xl tracking-[0.22em] text-champagne-300 uppercase">FATUM KREATIVE AIC</h3>
+                <p class="text-xs text-ivory-200/70 mt-2 mb-5">Designed &amp; Crafted with Love by FATUM KREATIVE AIC</p>
+
+                <!-- Social Links -->
+                <div class="flex items-center gap-4 mb-6">
+                    <a id="footer-ig-link" href="https://instagram.com/fattum_aic" target="_blank" rel="noopener noreferrer"
+                       class="w-10 h-10 rounded-full border border-champagne-400/50 flex items-center justify-center text-champagne-300 hover:bg-champagne-400 hover:text-burgundy-950 transition">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                    </a>
+                    <a id="footer-wa-link" href="https://wa.me/919740700754" target="_blank" rel="noopener noreferrer"
+                       class="w-10 h-10 rounded-full border border-champagne-400/50 flex items-center justify-center text-champagne-300 hover:bg-champagne-400 hover:text-burgundy-950 transition">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    </a>
+                </div>
+
+                <a id="footer-cta-link" href="https://wa.me/919740700754?text=Hi%20FATUM%20KREATIVE%20AIC%2C%20I%20would%20like%20to%20create%20my%20own%20wedding%20website!" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-champagne-400/60 text-champagne-300 text-xs uppercase tracking-[0.2em] hover:bg-champagne-400 hover:text-burgundy-950 transition">
+                    <span>Create Your Own Wedding Website</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ============================================================
+         07. FLOATING BACKGROUND MUSIC PLAYER
+    ============================================================ -->
+    <div id="music-player" class="hidden fixed bottom-5 right-5 z-40 items-center gap-2 bg-burgundy-950/95 border border-champagne-400/60 rounded-full pl-2 pr-4 py-2 shadow-2xl backdrop-blur-md">
+        <button id="music-toggle-btn" onclick="toggleMusic()"
+                class="w-10 h-10 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-600 text-burgundy-950 flex items-center justify-center shadow-md cursor-pointer">
+            <i id="music-icon" class="fa-solid fa-music text-sm"></i>
+        </button>
+        <div class="hidden sm:flex flex-col pr-1">
+            <span class="text-[10px] uppercase tracking-widest text-champagne-300 font-semibold leading-tight">Wedding Music</span>
+            <span id="music-status" class="text-[10px] text-ivory-200/70">Tap to play</span>
+        </div>
+        <audio id="bg-audio" loop></audio>
+    </div>
+
+    <!-- ============================================================
+         LIGHTBOX MODAL (Gallery)
+    ============================================================ -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/95 items-center justify-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-5 right-5 text-ivory-50 hover:text-champagne-300 text-3xl w-11 h-11 flex items-center justify-center">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <button onclick="prevPhoto()" class="absolute left-3 sm:left-8 text-ivory-50 hover:text-champagne-300 text-2xl w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Gallery Preview" class="max-h-[85vh] max-w-[90vw] object-contain rounded-xl border border-champagne-400/40 shadow-2xl">
+        <button onclick="nextPhoto()" class="absolute right-3 sm:right-8 text-ivory-50 hover:text-champagne-300 text-2xl w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ============================================================
+         OWNER MANAGEMENT MODAL (Local Configuration)
+    ============================================================ -->
+    <div id="owner-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+        <div class="bg-ivory-50 text-burgundy-950 rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl border-2 border-champagne-400">
+            <div class="flex items-center justify-between mb-6">
+                <h3 class="font-serif text-2xl font-bold text-burgundy-900">Owner Settings</h3>
+                <button onclick="closeOwnerModal()" class="text-burgundy-800 hover:text-burgundy-600 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="space-y-4 text-sm">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Wedding Date &amp; Time</label>
+                    <input type="datetime-local" id="set-date" class="w-full px-3 py-2 rounded-lg border border-burgundy-800/25">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Venue Name</label>
+                    <input type="text" id="set-venue" placeholder="e.g. Royal Palace Banquet" class="w-full px-3 py-2 rounded-lg border border-burgundy-800/25">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Full Venue Address</label>
+                    <input type="text" id="set-address" placeholder="Street, City, State" class="w-full px-3 py-2 rounded-lg border border-burgundy-800/25">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Google Maps URL</label>
+                    <input type="url" id="set-maps" placeholder="https://maps.google.com/..." class="w-full px-3 py-2 rounded-lg border border-burgundy-800/25">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Digital Gift Bank / UPI</label>
+                    <input type="text" id="set-gift-bank" placeholder="Bank Name / UPI" class="w-full px-3 py-2 rounded-lg border border-burgundy-800/25 mb-2">
+                    <input type="text" id="set-gift-num" placeholder="Account Number / UPI ID" class="w-full px-3 py-2 rounded-lg border border-burgundy-800/25">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Upload Background Music (MP3)</label>
+                    <input type="file" id="set-mp3" accept="audio/mp3,audio/*" class="w-full text-xs">
+                </div>
+                <div class="pt-3 border-t border-burgundy-800/15 space-y-3">
+                    <p class="text-xs font-bold uppercase tracking-wider text-burgundy-900">Load Original Photos (Instant Preview)</p>
+                    <div>
+                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Brand Logo (FATUM KREATIVE AIC)</label>
+                        <input type="file" id="set-logo-file" accept="image/*" class="w-full text-xs">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Hero Couple Portrait (Photo 1)</label>
+                        <input type="file" id="set-hero-file" accept="image/*" class="w-full text-xs">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Gallery Photo 2</label>
+                        <input type="file" id="set-gallery2-file" accept="image/*" class="w-full text-xs">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-burgundy-800 mb-1">Gallery Photo 3</label>
+                        <input type="file" id="set-gallery3-file" accept="image/*" class="w-full text-xs">
+                    </div>
+                </div>
+                <div class="pt-2 flex gap-3">
+                    <button onclick="saveOwnerSettings()" class="flex-1 py-2.5 rounded-full bg-burgundy-800 text-ivory-50 text-xs uppercase tracking-widest font-semibold hover:bg-burgundy-700">Save Settings</button>
+                    <button onclick="closeOwnerModal()" class="px-5 py-2.5 rounded-full border border-burgundy-800/30 text-xs uppercase tracking-widest">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* ============================================================
+           DEFAULT DATA (Using Original Uploaded Photos)
+        ============================================================ */
+        const photos = [
+            {
+                src: 'GEM_PHOTO_0B3F2D3F-2E7E-47BB-88C7-6106158E3363_L0_001_72532F28-160B-44F8-9DC8-F310206B9ABC_c7e62e74-175c-4596-bf1c-2f5045286724.jpeg',
+                caption: 'Umer & Sana — Nikah Portrait'
+            },
+            {
+                src: 'GEM_PHOTO_E84A491F-91A7-4E0C-B8C8-938370B63418_L0_001_011FA66A-FDF9-4218-B64F-E0770CC2DC83_f914e2a4-7786-426b-9f7d-e1e79f490b61.jpeg',
+                caption: 'Together in Faith & Love'
+            },
+            {
+                src: 'GEM_PHOTO_A39E10B8-1E54-4403-99E5-FCC0EC63A73F_L0_001_A11920C4-B73C-42F1-B8DA-3BCE9F4496F1_IMG_1596.jpeg',
+                caption: 'Royal Burgundy Inspiration'
+            }
+        ];
+
+        let currentPhotoIndex = 0;
+        let isMusicPlaying = false;
+        let countdownInterval = null;
+
+        /* ============================================================
+           TOAST HELPER (No alert/confirm)
+        ============================================================ */
+        function showToast(message, isError = false) {
+            const toast = document.getElementById('toast');
+            const msg = document.getElementById('toast-message');
+            const icon = document.getElementById('toast-icon');
+            msg.textContent = message;
+            icon.className = isError ? 'fa-solid fa-circle-exclamation text-red-400' : 'fa-solid fa-circle-check text-champagne-400';
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3500);
+        }
+
+        /* ============================================================
+           03. 3D ENVELOPE OPENING LOGIC
+        ============================================================ */
+        function openInvitation() {
+            const envelope = document.getElementById('envelope');
+            const overlay = document.getElementById('opening-overlay');
+            const main = document.getElementById('main-content');
+            const player = document.getElementById('music-player');
+
+            envelope.classList.add('opened');
+
+            setTimeout(() => {
+                overlay.style.opacity = '0';
+                main.classList.remove('hidden');
+                player.classList.remove('hidden');
+                player.classList.add('flex');
+
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                    initRevealObserver();
+                }, 900);
+            }, 1700);
+        }
+
+        function reopenEnvelope() {
+            const envelope = document.getElementById('envelope');
+            const overlay = document.getElementById('opening-overlay');
+            envelope.classList.remove('opened');
+            overlay.style.display = 'flex';
+            requestAnimationFrame(() => {
+                overlay.style.opacity = '1';
+            });
+        }
+
+        function switchStationeryView(view) {
+            const sections = {
+                hero: document.getElementById('hero'),
+                story: document.getElementById('story'),
+                countdown: document.getElementById('countdown'),
+                gallery: document.getElementById('gallery'),
+                details: document.getElementById('details'),
+                gift: document.getElementById('gift'),
+                rsvp: document.getElementById('rsvp'),
+                wishes: document.getElementById('wishes')
+            };
+
+            const visibleMap = {
+                all: ['hero', 'story', 'countdown', 'gallery', 'details', 'gift', 'rsvp', 'wishes'],
+                board: ['hero', 'countdown', 'gallery'],
+                details: ['details', 'countdown'],
+                story: ['story', 'gallery'],
+                gift: ['gift'],
+                rsvp: ['rsvp', 'wishes']
+            };
+
+            const activeList = visibleMap[view] || visibleMap.all;
+            Object.entries(sections).forEach(([key, el]) => {
+                if (!el) return;
+                el.classList.toggle('hidden', !activeList.includes(key));
+            });
+
+            document.querySelectorAll('.view-tab').forEach(btn => {
+                const isActive = btn.dataset.viewBtn === view;
+                btn.className = isActive
+                    ? 'view-tab px-4 py-2 rounded-full text-xs uppercase tracking-[0.18em] bg-burgundy-800 text-ivory-50 font-semibold'
+                    : 'view-tab px-4 py-2 rounded-full text-xs uppercase tracking-[0.18em] border border-burgundy-800/30 text-burgundy-900 hover:bg-burgundy-800 hover:text-ivory-50 transition';
+            });
+
+            if (view !== 'all' && view !== 'board') {
+                const targetEl = sections[view];
+                if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+            initRevealObserver();
+        }
+
+        /* ============================================================
+           06. GALLERY & LIGHTBOX
+        ============================================================ */
+        function renderGallery() {
+            const grid = document.getElementById('gallery-grid');
+            grid.innerHTML = photos.map((p, idx) => `
+                <div onclick="openLightbox(${idx})"
+                     class="group relative overflow-hidden rounded-2xl bg-ivory-50 p-3 border border-champagne-400/50 shadow-lg cursor-pointer hover:-translate-y-1 transition-all duration-300">
+                    <div class="overflow-hidden rounded-xl aspect-[4/5] bg-burgundy-900">
+                        <img src="${p.src}" alt="${p.caption}"
+                             onerror="this.src='https://placehold.co/500x625/3a0811/d4b47c?text=Umer+%26+Sana'"
+                             class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-700">
+                    </div>
+                    <p class="mt-3 text-center font-serif italic text-burgundy-900 text-sm">${p.caption}</p>
+                </div>
+            `).join('');
+        }
+
+        function openLightbox(idx) {
+            currentPhotoIndex = idx;
+            const lb = document.getElementById('lightbox');
+            document.getElementById('lightbox-img').src = photos[idx].src;
+            lb.classList.remove('hidden');
+            lb.classList.add('flex');
+        }
+
+        function closeLightbox() {
+            const lb = document.getElementById('lightbox');
+            lb.classList.add('hidden');
+            lb.classList.remove('flex');
+        }
+
+        function nextPhoto() {
+            currentPhotoIndex = (currentPhotoIndex + 1) % photos.length;
+            document.getElementById('lightbox-img').src = photos[currentPhotoIndex].src;
+        }
+
+        function prevPhoto() {
+            currentPhotoIndex = (currentPhotoIndex - 1 + photos.length) % photos.length;
+            document.getElementById('lightbox-img').src = photos[currentPhotoIndex].src;
+        }
+
+        /* ============================================================
+           07. MUSIC PLAYER
+        ============================================================ */
+        function toggleMusic() {
+            const audio = document.getElementById('bg-audio');
+            const icon = document.getElementById('music-icon');
+            const status = document.getElementById('music-status');
+
+            if (!audio.src) {
+                showToast('Upload an MP3 file in Owner Settings (top-right icon).', true);
+                return;
+            }
+
+            if (isMusicPlaying) {
+                audio.pause();
+                icon.className = 'fa-solid fa-music text-sm';
+                status.textContent = 'Paused';
+                isMusicPlaying = false;
+            } else {
+                audio.play().then(() => {
+                    icon.className = 'fa-solid fa-compact-disc spin-slow text-sm';
+                    status.textContent = 'Playing';
+                    isMusicPlaying = true;
+                }).catch(() => {
+                    showToast('Tap again to play audio.', true);
+                });
+            }
+        }
+
+        /* ============================================================
+           08. COUNTDOWN TIMER
+        ============================================================ */
+        function startCountdown(targetDateStr) {
+            if (countdownInterval) clearInterval(countdownInterval);
+            if (!targetDateStr) return;
+
+            const target = new Date(targetDateStr).getTime();
+            const update = () => {
+                const now = Date.now();
+                const diff = target - now;
+                if (diff <= 0) {
+                    document.getElementById('cd-days').textContent = '00';
+                    document.getElementById('cd-hours').textContent = '00';
+                    document.getElementById('cd-minutes').textContent = '00';
+                    document.getElementById('cd-seconds').textContent = '00';
+                    return;
+                }
+                document.getElementById('cd-days').textContent = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0');
+                document.getElementById('cd-minutes').textContent = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, '0');
+                document.getElementById('cd-seconds').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+            };
+            update();
+            countdownInterval = setInterval(update, 1000);
+        }
+
+        /* ============================================================
+           10. COPY DIGITAL GIFT
+        ============================================================ */
+        function copyGiftDetails() {
+            const text = document.getElementById('gift-account-number').textContent;
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast('Gift details copied to clipboard!');
+        }
+
+        /* ============================================================
+           11 & 12. RSVP & GUEST WISHES (localStorage persistence)
+        ============================================================ */
+        document.getElementById('rsvp-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const entry = {
+                name: document.getElementById('rsvp-name').value.trim(),
+                attendance: document.querySelector('input[name="attendance"]:checked').value,
+                guests: document.getElementById('rsvp-guests').value,
+                message: document.getElementById('rsvp-message').value.trim(),
+                time: new Date().toLocaleString()
+            };
+            const list = JSON.parse(localStorage.getItem('umer_sana_rsvp') || '[]');
+            list.unshift(entry);
+            localStorage.setItem('umer_sana_rsvp', JSON.stringify(list));
+            this.reset();
+            showToast(`Thank you, ${entry.name}! Your RSVP has been recorded.`);
+        });
+
+        function renderWishes() {
+            const list = JSON.parse(localStorage.getItem('umer_sana_wishes') || '[]');
+            const container = document.getElementById('wishes-list');
+            if (list.length === 0) {
+                container.innerHTML = `<p class="col-span-full text-center font-serif italic text-burgundy-900/60">Be the first to send prayers and wishes to Umer &amp; Sana.</p>`;
+                return;
+            }
+            container.innerHTML = list.map(w => `
+                <div class="bg-ivory-50 border border-champagne-400/50 rounded-2xl p-6 shadow-md">
+                    <div class="flex items-center justify-between mb-2">
+                        <h4 class="font-serif font-bold text-burgundy-900 text-lg">${w.name}</h4>
+                        <i class="fa-solid fa-heart text-burgundy-700/60 text-xs"></i>
+                    </div>
+                    <p class="text-sm text-burgundy-900/80 leading-relaxed">${w.text}</p>
+                </div>
+            `).join('');
+        }
+
+        document.getElementById('wish-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const wish = {
+                name: document.getElementById('wish-name').value.trim(),
+                text: document.getElementById('wish-text').value.trim()
+            };
+            const list = JSON.parse(localStorage.getItem('umer_sana_wishes') || '[]');
+            list.unshift(wish);
+            localStorage.setItem('umer_sana_wishes', JSON.stringify(list));
+            this.reset();
+            renderWishes();
+            showToast('Your lovely wish has been posted!');
+        });
+
+        /* ============================================================
+           OWNER SETTINGS MODAL
+        ============================================================ */
+        function openOwnerModal() {
+            const modal = document.getElementById('owner-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeOwnerModal() {
+            const modal = document.getElementById('owner-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function applySettings(s) {
+            if (s.date) {
+                const d = new Date(s.date);
+                const formatted = d.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+                const timeFormatted = d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
+                document.getElementById('hero-date-display').textContent = formatted;
+                document.getElementById('detail-date').textContent = `Date: ${formatted}`;
+                document.getElementById('detail-time').textContent = `Time: ${timeFormatted}`;
+                document.getElementById('countdown-note').textContent = `Counting down to ${formatted}`;
+                startCountdown(s.date);
+            }
+            if (s.venue) document.getElementById('detail-venue').textContent = s.venue;
+            if (s.address) document.getElementById('detail-address').textContent = s.address;
+            if (s.maps) document.getElementById('detail-maps-link').href = s.maps;
+            if (s.giftBank) document.getElementById('gift-bank-name').textContent = s.giftBank;
+            if (s.giftNum) document.getElementById('gift-account-number').textContent = s.giftNum;
+        }
+
+        function saveOwnerSettings() {
+            const s = {
+                date: document.getElementById('set-date').value,
+                venue: document.getElementById('set-venue').value.trim(),
+                address: document.getElementById('set-address').value.trim(),
+                maps: document.getElementById('set-maps').value.trim(),
+                giftBank: document.getElementById('set-gift-bank').value.trim(),
+                giftNum: document.getElementById('set-gift-num').value.trim()
+            };
+            localStorage.setItem('umer_sana_settings', JSON.stringify(s));
+            applySettings(s);
+
+            const mp3Input = document.getElementById('set-mp3');
+            if (mp3Input.files && mp3Input.files[0]) {
+                const url = URL.createObjectURL(mp3Input.files[0]);
+                const audio = document.getElementById('bg-audio');
+                audio.src = url;
+                document.getElementById('music-status').textContent = 'Ready to play';
+            }
+
+            // Load local original images directly into the live preview
+            const logoInput = document.getElementById('set-logo-file');
+            if (logoInput.files && logoInput.files[0]) {
+                const logoUrl = URL.createObjectURL(logoInput.files[0]);
+                document.querySelectorAll('img[alt*="FATUM KREATIVE AIC"]').forEach(img => {
+                    img.src = logoUrl;
+                });
+            }
+
+            const heroInput = document.getElementById('set-hero-file');
+            if (heroInput.files && heroInput.files[0]) {
+                const heroUrl = URL.createObjectURL(heroInput.files[0]);
+                const heroImg = document.querySelector('img[alt="Umer & Sana Main Couple Portrait"]');
+                if (heroImg) heroImg.src = heroUrl;
+                photos[0].src = heroUrl;
+            }
+
+            const g2Input = document.getElementById('set-gallery2-file');
+            if (g2Input.files && g2Input.files[0]) {
+                photos[1].src = URL.createObjectURL(g2Input.files[0]);
+            }
+
+            const g3Input = document.getElementById('set-gallery3-file');
+            if (g3Input.files && g3Input.files[0]) {
+                photos[2].src = URL.createObjectURL(g3Input.files[0]);
+            }
+
+            renderGallery();
+            closeOwnerModal();
+            showToast('Website settings & photos updated!');
+        }
+
+        /* ============================================================
+           SCROLL REVEAL OBSERVER
+        ============================================================ */
+        function initRevealObserver() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        }
+
+        /* ============================================================
+           INITIALIZE ON LOAD
+        ============================================================ */
+        window.onload = function() {
+            renderGallery();
+            renderWishes();
+            const saved = JSON.parse(localStorage.getItem('umer_sana_settings') || '{}');
+            applySettings(saved);
+            if (!saved.date) {
+                startCountdown('2027-05-09T10:00:00');
+            }
+        };
+    </script>
+</body>
+</html>
